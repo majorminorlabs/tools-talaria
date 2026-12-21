@@ -104,3 +104,7 @@ Report issues through [GitHub Issues](https://github.com/majorminorlabs/tools-ta
 with private tokens, hostnames and conversation content removed.
 
 [MIT](LICENSE), by MAJOR//MINOR. See [third-party notices](THIRD_PARTY_NOTICES.md).
+
+## Related projects
+
+[Hermes Voice](https://github.com/majorminorlabs/hermes-voice) · [cairn](https://github.com/majorminorlabs/cairn-os) · [All projects](https://github.com/majorminorlabs/majorminorlabs)
